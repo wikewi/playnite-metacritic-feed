@@ -45,6 +45,11 @@
     "title": "Adorable Adventures"
   },
   {
+    "appid": 2710920,
+    "metascore": 80,
+    "title": "Aeterna Lucis"
+  },
+  {
     "appid": 1836560,
     "metascore": 82,
     "title": "Aether & Iron"
@@ -576,7 +581,7 @@
   },
   {
     "appid": 3681610,
-    "metascore": 77,
+    "metascore": 76,
     "title": "Dragon Quest Monsters: The Withered World"
   },
   {
@@ -886,7 +891,7 @@
   },
   {
     "appid": 3161310,
-    "metascore": 75,
+    "metascore": 76,
     "title": "Hela: of Mice & Magic"
   },
   {
@@ -1511,7 +1516,7 @@
   },
   {
     "appid": null,
-    "metascore": 61,
+    "metascore": 62,
     "title": "Qliphah in Providence's Shadow"
   },
   {
@@ -1543,6 +1548,11 @@
     "appid": 3166150,
     "metascore": 72,
     "title": "Ratcheteer DX"
+  },
+  {
+    "appid": 4084710,
+    "metascore": 83,
+    "title": "Rayman Legends Retold"
   },
   {
     "appid": 4094670,
@@ -1758,6 +1768,11 @@
     "appid": 3748520,
     "metascore": 76,
     "title": "SPRAWL zero"
+  },
+  {
+    "appid": 3677850,
+    "metascore": 77,
+    "title": "Springs, Eternal"
   },
   {
     "appid": null,
@@ -2030,6 +2045,11 @@
     "title": "Thick as Thieves"
   },
   {
+    "appid": 4200960,
+    "metascore": 89,
+    "title": "Thief: The Dark Project Remastered"
+  },
+  {
     "appid": 3693650,
     "metascore": 74,
     "title": "Thrifty Business"
@@ -2141,7 +2161,7 @@
   },
   {
     "appid": 3743260,
-    "metascore": 79,
+    "metascore": 77,
     "title": "Virtue and a Sledgehammer"
   },
   {
@@ -2161,7 +2181,7 @@
   },
   {
     "appid": 2272360,
-    "metascore": 83,
+    "metascore": 84,
     "title": "Warhammer 40,000: Dawn of War IV"
   },
   {
