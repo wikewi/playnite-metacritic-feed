@@ -46,7 +46,7 @@
   },
   {
     "appid": 2710920,
-    "metascore": 80,
+    "metascore": 81,
     "title": "Aeterna Lucis"
   },
   {
@@ -1450,6 +1450,11 @@
     "title": "Perfect Tides: Station to Station"
   },
   {
+    "appid": null,
+    "metascore": 80,
+    "title": "Petit Planet"
+  },
+  {
     "appid": 4115450,
     "metascore": 88,
     "title": "Phantom Blade Zero"
@@ -2156,7 +2161,7 @@
   },
   {
     "appid": 3934250,
-    "metascore": 85,
+    "metascore": 86,
     "title": "Village in the Shade"
   },
   {
