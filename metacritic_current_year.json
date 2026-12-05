@@ -46,7 +46,7 @@
   },
   {
     "appid": 2710920,
-    "metascore": 81,
+    "metascore": 80,
     "title": "Aeterna Lucis"
   },
   {
@@ -83,6 +83,11 @@
     "appid": 2706020,
     "metascore": 73,
     "title": "ALL WILL FALL"
+  },
+  {
+    "appid": 2644100,
+    "metascore": 83,
+    "title": "Allogloom"
   },
   {
     "appid": 2644100,
@@ -158,6 +163,11 @@
     "appid": 3751950,
     "metascore": 83,
     "title": "Assassin's Creed Black Flag Resynced"
+  },
+  {
+    "appid": null,
+    "metascore": 73,
+    "title": "Attack on Titan 3"
   },
   {
     "appid": 2396130,
@@ -445,11 +455,6 @@
     "title": "Cult of the Lamb: Woolhaven"
   },
   {
-    "appid": 1684930,
-    "metascore": 83,
-    "title": "CULTIC"
-  },
-  {
     "appid": 1895460,
     "metascore": 70,
     "title": "D-topia"
@@ -606,7 +611,7 @@
   },
   {
     "appid": 4019220,
-    "metascore": 85,
+    "metascore": 84,
     "title": "Dressmaker"
   },
   {
@@ -868,6 +873,11 @@
     "appid": 2340130,
     "metascore": 72,
     "title": "Ground Zero"
+  },
+  {
+    "appid": 3734220,
+    "metascore": 76,
+    "title": "Guns of Eschaton"
   },
   {
     "appid": 2191280,
@@ -1520,6 +1530,11 @@
     "title": "Project Songbird"
   },
   {
+    "appid": 3432860,
+    "metascore": 78,
+    "title": "Psycho-Sleuth"
+  },
+  {
     "appid": null,
     "metascore": 62,
     "title": "Qliphah in Providence's Shadow"
@@ -1726,7 +1741,7 @@
   },
   {
     "appid": null,
-    "metascore": 54,
+    "metascore": 53,
     "title": "Shrek 2 Remastered"
   },
   {
@@ -2051,7 +2066,7 @@
   },
   {
     "appid": 4200960,
-    "metascore": 89,
+    "metascore": 86,
     "title": "Thief: The Dark Project Remastered"
   },
   {
@@ -2178,6 +2193,11 @@
     "appid": null,
     "metascore": 77,
     "title": "Vultures - Scavengers of Death"
+  },
+  {
+    "appid": 2686570,
+    "metascore": 83,
+    "title": "Waltz and Jam"
   },
   {
     "appid": 3115160,
