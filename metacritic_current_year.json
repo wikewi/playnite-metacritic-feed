@@ -430,6 +430,11 @@
     "title": "Croc 2 Kingdom of the Gobbos"
   },
   {
+    "appid": null,
+    "metascore": 77,
+    "title": "Cronos: The New Dawn - Lazarus"
+  },
+  {
     "appid": 3858650,
     "metascore": 76,
     "title": "Crushed in Time"
@@ -876,7 +881,7 @@
   },
   {
     "appid": 3734220,
-    "metascore": 76,
+    "metascore": 77,
     "title": "Guns of Eschaton"
   },
   {
@@ -901,7 +906,7 @@
   },
   {
     "appid": 3161310,
-    "metascore": 76,
+    "metascore": 75,
     "title": "Hela: of Mice & Magic"
   },
   {
@@ -1013,6 +1018,11 @@
     "appid": 2820820,
     "metascore": 75,
     "title": "Jotunnslayer: Hordes of Hel"
+  },
+  {
+    "appid": null,
+    "metascore": 76,
+    "title": "Just Dance: Decades of Hits"
   },
   {
     "appid": null,
@@ -1446,7 +1456,7 @@
   },
   {
     "appid": 3695930,
-    "metascore": 72,
+    "metascore": 71,
     "title": "Penguin Colony"
   },
   {
@@ -1791,7 +1801,7 @@
   },
   {
     "appid": 3677850,
-    "metascore": 77,
+    "metascore": 75,
     "title": "Springs, Eternal"
   },
   {
@@ -1918,11 +1928,6 @@
     "appid": 3929630,
     "metascore": 79,
     "title": "Terrinoth: Heroes of Descent"
-  },
-  {
-    "appid": 4491360,
-    "metascore": 76,
-    "title": "The 7th Guest Remake"
   },
   {
     "appid": 3483510,
@@ -2196,7 +2201,7 @@
   },
   {
     "appid": 2686570,
-    "metascore": 83,
+    "metascore": 85,
     "title": "Waltz and Jam"
   },
   {
