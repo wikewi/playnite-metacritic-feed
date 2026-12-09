@@ -131,7 +131,7 @@
   },
   {
     "appid": 3498700,
-    "metascore": 84,
+    "metascore": 80,
     "title": "Appulse"
   },
   {
@@ -426,7 +426,7 @@
   },
   {
     "appid": 4198360,
-    "metascore": 68,
+    "metascore": 69,
     "title": "Croc 2 Kingdom of the Gobbos"
   },
   {
@@ -670,6 +670,11 @@
     "title": "Echoes of Aincrad"
   },
   {
+    "appid": 2738170,
+    "metascore": 45,
+    "title": "Edge of Memories"
+  },
+  {
     "appid": null,
     "metascore": 76,
     "title": "eFootball Kick-Off!"
@@ -821,6 +826,11 @@
   },
   {
     "appid": null,
+    "metascore": 86,
+    "title": "Ghost of Yotei: Complete Edition"
+  },
+  {
+    "appid": null,
     "metascore": 84,
     "title": "Ghost of Yotei: Echoes of Sekigahara"
   },
@@ -881,7 +891,7 @@
   },
   {
     "appid": 3734220,
-    "metascore": 77,
+    "metascore": 76,
     "title": "Guns of Eschaton"
   },
   {
@@ -1018,11 +1028,6 @@
     "appid": 2820820,
     "metascore": 75,
     "title": "Jotunnslayer: Hordes of Hel"
-  },
-  {
-    "appid": null,
-    "metascore": 76,
-    "title": "Just Dance: Decades of Hits"
   },
   {
     "appid": null,
@@ -1930,6 +1935,11 @@
     "title": "Terrinoth: Heroes of Descent"
   },
   {
+    "appid": 4491360,
+    "metascore": 76,
+    "title": "The 7th Guest Remake"
+  },
+  {
     "appid": 3483510,
     "metascore": 78,
     "title": "The Adventures of Elliot: The Millennium Tales"
@@ -2071,7 +2081,7 @@
   },
   {
     "appid": 4200960,
-    "metascore": 86,
+    "metascore": 85,
     "title": "Thief: The Dark Project Remastered"
   },
   {
@@ -2293,11 +2303,6 @@
     "appid": 3717070,
     "metascore": 78,
     "title": "WWE 2K26"
-  },
-  {
-    "appid": null,
-    "metascore": 86,
-    "title": "Xenoblade Chronicles 2: Nintendo Switch 2 Edition"
   },
   {
     "appid": 538030,
