@@ -766,7 +766,7 @@
   },
   {
     "appid": 1462040,
-    "metascore": 89,
+    "metascore": 90,
     "title": "Final Fantasy VII Remake Intergrade"
   },
   {
@@ -818,11 +818,6 @@
     "appid": 1290760,
     "metascore": 75,
     "title": "Gecko Gods"
-  },
-  {
-    "appid": null,
-    "metascore": 86,
-    "title": "Ghost of Yotei: Complete Edition"
   },
   {
     "appid": null,
@@ -1171,7 +1166,7 @@
   },
   {
     "appid": null,
-    "metascore": 76,
+    "metascore": 77,
     "title": "Mario Tennis Fever"
   },
   {
@@ -1453,6 +1448,11 @@
     "appid": 2701440,
     "metascore": 83,
     "title": "PARANORMASIGHT: The Mermaid's Curse"
+  },
+  {
+    "appid": 2694490,
+    "metascore": null,
+    "title": "Path of Exile 2"
   },
   {
     "appid": 3199650,
@@ -2303,6 +2303,11 @@
     "appid": 3717070,
     "metascore": 78,
     "title": "WWE 2K26"
+  },
+  {
+    "appid": null,
+    "metascore": 86,
+    "title": "Xenoblade Chronicles 2: Nintendo Switch 2 Edition"
   },
   {
     "appid": 538030,
