@@ -240,6 +240,11 @@
     "title": "Bluey's Happy Snaps"
   },
   {
+    "appid": 3064040,
+    "metascore": 78,
+    "title": "Bluey's Happy Snaps"
+  },
+  {
     "appid": 4127530,
     "metascore": 72,
     "title": "Bluey's Quest for the Gold Pen"
@@ -620,6 +625,11 @@
     "title": "Dressmaker"
   },
   {
+    "appid": null,
+    "metascore": 82,
+    "title": "Drunken Goddess Reflux"
+  },
+  {
     "appid": 2959770,
     "metascore": 72,
     "title": "Duck Side of the Moon"
@@ -826,11 +836,6 @@
   },
   {
     "appid": null,
-    "metascore": 86,
-    "title": "Ghost of Yotei: Complete Edition"
-  },
-  {
-    "appid": null,
     "metascore": 84,
     "title": "Ghost of Yotei: Echoes of Sekigahara"
   },
@@ -998,11 +1003,6 @@
     "appid": null,
     "metascore": 52,
     "title": "INDUSTRIA II"
-  },
-  {
-    "appid": 2723430,
-    "metascore": 78,
-    "title": "inKONBINI: One Store. Many Stories"
   },
   {
     "appid": 2353060,
@@ -1261,7 +1261,7 @@
   },
   {
     "appid": 3282300,
-    "metascore": 64,
+    "metascore": 66,
     "title": "Mistfall Hunter"
   },
   {
@@ -1308,11 +1308,6 @@
     "appid": 2584270,
     "metascore": 82,
     "title": "Mortal Shell II"
-  },
-  {
-    "appid": 3914860,
-    "metascore": 78,
-    "title": "Moss: The Forgotten Relic"
   },
   {
     "appid": 3914860,
@@ -1486,7 +1481,7 @@
   },
   {
     "appid": null,
-    "metascore": 79,
+    "metascore": 80,
     "title": "Petit Planet"
   },
   {
@@ -1820,6 +1815,11 @@
     "title": "Springs, Eternal"
   },
   {
+    "appid": 4452700,
+    "metascore": 79,
+    "title": "Stage Tour"
+  },
+  {
     "appid": null,
     "metascore": 81,
     "title": "Star Fox"
@@ -1928,6 +1928,11 @@
     "appid": null,
     "metascore": 81,
     "title": "Temirana: The Lucky Princess and the Tragic Knights"
+  },
+  {
+    "appid": 2121510,
+    "metascore": 78,
+    "title": "Tenebris Somnia"
   },
   {
     "appid": 1176470,
@@ -2200,6 +2205,11 @@
     "title": "Village in the Shade"
   },
   {
+    "appid": 3112260,
+    "metascore": 84,
+    "title": "Virtua Fighter 5 R.E.V.O. World Stage"
+  },
+  {
     "appid": 3743260,
     "metascore": 77,
     "title": "Virtue and a Sledgehammer"
@@ -2208,6 +2218,11 @@
     "appid": null,
     "metascore": 78,
     "title": "Voidling Bound"
+  },
+  {
+    "appid": 4523120,
+    "metascore": 84,
+    "title": "Volvy's Adventure: Reslimed"
   },
   {
     "appid": null,
@@ -2308,6 +2323,11 @@
     "appid": 3717070,
     "metascore": 78,
     "title": "WWE 2K26"
+  },
+  {
+    "appid": null,
+    "metascore": 86,
+    "title": "Xenoblade Chronicles 2: Nintendo Switch 2 Edition"
   },
   {
     "appid": 538030,
