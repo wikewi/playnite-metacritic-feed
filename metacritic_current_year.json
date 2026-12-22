@@ -825,11 +825,6 @@
     "title": "Gecko Gods"
   },
   {
-    "appid": 1290760,
-    "metascore": 75,
-    "title": "Gecko Gods"
-  },
-  {
     "appid": null,
     "metascore": 86,
     "title": "Ghost of Yotei: Complete Edition"
@@ -1551,7 +1546,7 @@
   },
   {
     "appid": 3384600,
-    "metascore": 79,
+    "metascore": 78,
     "title": "Professor Layton and the New World of Steam"
   },
   {
@@ -1698,11 +1693,6 @@
     "appid": 1374490,
     "metascore": 75,
     "title": "RuneScape: Dragonwilds"
-  },
-  {
-    "appid": 2488290,
-    "metascore": 65,
-    "title": "RUSHING BEAT X: Return of Brawl Brothers"
   },
   {
     "appid": 2488290,
@@ -1888,6 +1878,11 @@
     "appid": 3486530,
     "metascore": 66,
     "title": "Stupid Never Dies"
+  },
+  {
+    "appid": 3290690,
+    "metascore": 75,
+    "title": "Styx: Blades of Greed"
   },
   {
     "appid": 3756010,
@@ -2348,6 +2343,11 @@
     "appid": 3937550,
     "metascore": 74,
     "title": "Yakuza Kiwami 3 & Dark Ties"
+  },
+  {
+    "appid": 2330110,
+    "metascore": 65,
+    "title": "Yerba Buena"
   },
   {
     "appid": null,
