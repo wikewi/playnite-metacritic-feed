@@ -676,7 +676,7 @@
   },
   {
     "appid": 2738170,
-    "metascore": 45,
+    "metascore": 53,
     "title": "Edge of Memories"
   },
   {
@@ -818,11 +818,6 @@
     "appid": 3010850,
     "metascore": 87,
     "title": "Gears of War: E-Day"
-  },
-  {
-    "appid": 1290760,
-    "metascore": 75,
-    "title": "Gecko Gods"
   },
   {
     "appid": null,
@@ -1546,7 +1541,7 @@
   },
   {
     "appid": 3384600,
-    "metascore": 78,
+    "metascore": 73,
     "title": "Professor Layton and the New World of Steam"
   },
   {
@@ -1878,6 +1873,11 @@
     "appid": 3486530,
     "metascore": 66,
     "title": "Stupid Never Dies"
+  },
+  {
+    "appid": 3290690,
+    "metascore": 75,
+    "title": "Styx: Blades of Greed"
   },
   {
     "appid": 3290690,
@@ -2301,7 +2301,7 @@
   },
   {
     "appid": 2572040,
-    "metascore": 81,
+    "metascore": 82,
     "title": "Woodo"
   },
   {
