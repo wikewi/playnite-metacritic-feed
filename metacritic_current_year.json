@@ -831,11 +831,6 @@
   },
   {
     "appid": null,
-    "metascore": 86,
-    "title": "Ghost of Yotei: Complete Edition"
-  },
-  {
-    "appid": null,
     "metascore": 84,
     "title": "Ghost of Yotei: Echoes of Sekigahara"
   },
@@ -896,7 +891,7 @@
   },
   {
     "appid": 3734220,
-    "metascore": 75,
+    "metascore": 73,
     "title": "Guns of Eschaton"
   },
   {
@@ -1601,7 +1596,7 @@
   },
   {
     "appid": 4084710,
-    "metascore": 83,
+    "metascore": 82,
     "title": "Rayman Legends Retold"
   },
   {
@@ -1698,11 +1693,6 @@
     "appid": 1374490,
     "metascore": 75,
     "title": "RuneScape: Dragonwilds"
-  },
-  {
-    "appid": 2488290,
-    "metascore": 65,
-    "title": "RUSHING BEAT X: Return of Brawl Brothers"
   },
   {
     "appid": null,
@@ -2335,6 +2325,11 @@
     "title": "WWE 2K26"
   },
   {
+    "appid": null,
+    "metascore": 86,
+    "title": "Xenoblade Chronicles 2: Nintendo Switch 2 Edition"
+  },
+  {
     "appid": 538030,
     "metascore": 82,
     "title": "Xenonauts 2"
@@ -2343,6 +2338,11 @@
     "appid": 3937550,
     "metascore": 74,
     "title": "Yakuza Kiwami 3 & Dark Ties"
+  },
+  {
+    "appid": 2330110,
+    "metascore": 65,
+    "title": "Yerba Buena"
   },
   {
     "appid": 2330110,
