@@ -831,6 +831,11 @@
   },
   {
     "appid": null,
+    "metascore": 86,
+    "title": "Ghost of Yotei: Complete Edition"
+  },
+  {
+    "appid": null,
     "metascore": 84,
     "title": "Ghost of Yotei: Echoes of Sekigahara"
   },
@@ -1695,6 +1700,11 @@
     "title": "RuneScape: Dragonwilds"
   },
   {
+    "appid": 2488290,
+    "metascore": 65,
+    "title": "RUSHING BEAT X: Return of Brawl Brothers"
+  },
+  {
     "appid": null,
     "metascore": 84,
     "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Cost of Hope"
@@ -2325,11 +2335,6 @@
     "title": "WWE 2K26"
   },
   {
-    "appid": null,
-    "metascore": 86,
-    "title": "Xenoblade Chronicles 2: Nintendo Switch 2 Edition"
-  },
-  {
     "appid": 538030,
     "metascore": 82,
     "title": "Xenonauts 2"
@@ -2338,11 +2343,6 @@
     "appid": 3937550,
     "metascore": 74,
     "title": "Yakuza Kiwami 3 & Dark Ties"
-  },
-  {
-    "appid": 2330110,
-    "metascore": 65,
-    "title": "Yerba Buena"
   },
   {
     "appid": 2330110,
